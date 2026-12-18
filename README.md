@@ -23,7 +23,7 @@ A classic Snake Game built with **React, Vite, and Firebase**.
 
 ##  How to Play
 
-Login → Click **Start Game** → Eat the food → Avoid the walls and yourself → Beat your high score! 🏆
+Start the game from given link -> Login -> Click **Start Game** -> Eat the food -> Avoid the walls and yourself -> Beat your high score!
 
 ##  Author
 
